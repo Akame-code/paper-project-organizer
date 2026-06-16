@@ -1,0 +1,8 @@
+interface:
+  display_name: "Paper Project Organizer"
+  short_description: "Organize paper folders and research threads."
+  default_prompt: "Use $paper-project-organizer to set up a reusable paper project workspace with folders, intake questions, threads, and handoff files."
+
+policy:
+  allow_implicit_invocation: true
+
